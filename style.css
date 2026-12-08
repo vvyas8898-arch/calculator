@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #1b1035, #07060d 70%);
+}
+
+/* The calculator box */
+.calculator {
+    width: 100%;
+    max-width: 340px;
+    padding: 22px;
+    border-radius: 24px;
+    background: #12111c;
+    border: 1px solid #2a2840;
+    box-shadow: 0 0 40px rgba(140, 82, 255, 0.25),
+                0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+.title {
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #a78bfa;
+    margin-bottom: 14px;
+}
+
+/* The screen */
+.display {
+    background: #0a0912;
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    text-align: right;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.history {
+    color: #6b6890;
+    font-size: 16px;
+    min-height: 22px;
+}
+
+.current {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 600;
+    word-break: break-all;
+    text-shadow: 0 0 12px rgba(167, 139, 250, 0.5);
+}
+
+/* Button grid: 4 columns */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 62px;
+    border: none;
+    border-radius: 16px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #e9e7ff;
+    background: #1e1c2e;
+    cursor: pointer;
+    transition: transform 0.08s, background 0.15s, box-shadow 0.15s;
+}
+
+.btn:hover {
+    background: #2a2742;
+}
+
+.btn:active {
+    transform: scale(0.93);
+}
+
+/* AC, DEL, % */
+.func {
+    color: #a78bfa;
+    background: #221d3a;
+}
+
+/* + − × ÷ */
+.op {
+    color: #ffffff;
+    background: #5b3fd1;
+}
+
+.op:hover {
+    background: #6d4ff0;
+    box-shadow: 0 0 14px rgba(109, 79, 240, 0.6);
+}
+
+/* = button */
+.equals {
+    grid-column: span 2;
+    color: #ffffff;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+}
+
+.euals:hover {
+    box-shadow: 0 0 18px rgba(236, 72, 153, 0.6);
+}
+
+.zero {
+    grid-column: span 1;
+}

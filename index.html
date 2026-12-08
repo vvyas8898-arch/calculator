@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CU Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1 class="title">CU Calculator</h1>
+
+        <div class="display">
+            <div class="history">{{HISTORY}}</div>
+            <div class="current">{{CURRENT}}</div>
+        </div>
+
+        <form class="buttons" method="get" action="/">
+            <input type="hidden" name="cur" value="{{CURRENT}}">
+            <input type="hidden" name="prev" value="{{PREV}}">
+            <input type="hidden" name="op" value="{{OP}}">
+            <input type="hidden" name="just" value="{{JUST}}">
+
+            <button class="btn func" name="key" value="ac">AC</button>
+            <button class="btn func" name="key" value="del">DEL</button>
+            <button class="btn func" name="key" value="mod">%</button>
+            <button class="btn op" name="key" value="div">÷</button>
+
+            <button class="btn" name="key" value="7">7</button>
+            <button class="btn" name="key" value="8">8</button>
+            <button class="btn" name="key" value="9">9</button>
+            <button class="btn op" name="key" value="mul">×</button>
+
+            <button class="btn" name="key" value="4">4</button>
+            <button class="btn" name="key" value="5">5</button>
+            <button class="btn" name="key" value="6">6</button>
+            <button class="btn" name="key" value="sub">−</button>
+
+            <button class="btn" name="key" value="1">1</button>
+            <button class="btn" name="key" value="2">2</button>
+            <button class="btn" name="key" value="3">3</button>
+            <button class="btn op" name="key" value="add">+</button>
+
+            <button class="btn zero" name="key" value="0">0</button>
+            <button class="btn" name="key" value="dot">.</button>
+            <button class="btn equals" name="key" value="eq">=</button>
+        </form>
+    </div>
+
+</body>
+</html>
